@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-Agent Orchestration Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Multi-Agent Orchestration Dashboard</h1>
+    <div id="summary-bar" aria-label="상태 요약">
+      <div class="stat-chip"><span class="stat-label">총 에이전트</span><span class="stat-value" id="stat-total-agents">8</span></div>
+      <div class="stat-chip"><span class="stat-label">실행 중</span><span class="stat-value" id="stat-running">2</span></div>
+      <div class="stat-chip"><span class="stat-label">대기 중</span><span class="stat-value" id="stat-waiting">2</span></div>
+      <div class="stat-chip"><span class="stat-label">오류</span><span class="stat-value" id="stat-error">1</span></div>
+      <div class="stat-chip"><span class="stat-label">진행 중 작업</span><span class="stat-value" id="stat-in-progress">2</span></div>
+      <div class="stat-chip"><span class="stat-label">활성 전략</span><span class="stat-value" id="stat-active-strategy">리더형</span></div>
+    </div>
+  </header>
+
+  <main class="dashboard-grid">
+    <section id="panel-agents" class="panel">
+      <div class="panel-header">
+        <h2>에이전트</h2>
+        <button class="panel-toggle" type="button" aria-label="에이전트 패널 접기" aria-expanded="true">▼</button>
+      </div>
+      <div class="panel-body" id="agents-body"></div>
+    </section>
+
+    <section id="panel-tasks" class="panel">
+      <div class="panel-header">
+        <h2>작업 목록</h2>
+        <button class="panel-toggle" type="button" aria-label="작업 목록 패널 접기" aria-expanded="true">▼</button>
+      </div>
+      <div class="panel-body" id="tasks-body"></div>
+    </section>
+
+    <section id="panel-logs" class="panel">
+      <div class="panel-header">
+        <h2>로그 &amp; 메모</h2>
+        <button class="panel-toggle" type="button" aria-label="로그와 메모 패널 접기" aria-expanded="true">▼</button>
+      </div>
+      <div class="panel-body" id="logs-body"></div>
+    </section>
+
+    <section id="panel-strategy" class="panel">
+      <div class="panel-header">
+        <h2>전략 선택</h2>
+        <button class="panel-toggle" type="button" aria-label="전략 선택 패널 접기" aria-expanded="true">▼</button>
+      </div>
+      <div class="panel-body" id="strategy-body"></div>
+    </section>
+  </main>
+
+  <nav class="mobile-nav" id="mobile-nav" role="tablist" aria-label="패널 탐색">
+    <button class="mobile-nav-btn active" role="tab" data-panel="panel-agents" aria-selected="true" aria-controls="panel-agents">
+      <span class="mobile-nav-icon">🤖</span>
+      <span class="mobile-nav-label">에이전트</span>
+    </button>
+    <button class="mobile-nav-btn" role="tab" data-panel="panel-tasks" aria-selected="false" aria-controls="panel-tasks">
+      <span class="mobile-nav-icon">📋</span>
+      <span class="mobile-nav-label">작업</span>
+    </button>
+    <button class="mobile-nav-btn" role="tab" data-panel="panel-logs" aria-selected="false" aria-controls="panel-logs">
+      <span class="mobile-nav-icon">📝</span>
+      <span class="mobile-nav-label">로그</span>
+    </button>
+    <button class="mobile-nav-btn" role="tab" data-panel="panel-strategy" aria-selected="false" aria-controls="panel-strategy">
+      <span class="mobile-nav-icon">⚙️</span>
+      <span class="mobile-nav-label">전략</span>
+    </button>
+  </nav>
+</body>
+</html>

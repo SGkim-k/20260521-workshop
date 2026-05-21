@@ -1,0 +1,60 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - heading "Multi-Agent Orchestration Dashboard" [level=1] [ref=e3]
+    - generic "상태 요약" [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: 총 에이전트
+        - generic [ref=e7]: "8"
+      - generic [ref=e8]:
+        - generic [ref=e9]: 실행 중
+        - generic [ref=e10]: "2"
+      - generic [ref=e11]:
+        - generic [ref=e12]: 대기 중
+        - generic [ref=e13]: "2"
+      - generic [ref=e14]:
+        - generic [ref=e15]: 오류
+        - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - generic [ref=e18]: 진행 중 작업
+        - generic [ref=e19]: "2"
+      - generic [ref=e20]:
+        - generic [ref=e21]: 활성 전략
+        - generic [ref=e22]: 위원회형
+  - main [ref=e23]:
+    - text: 🔴 🔴 🔴 🔴 🔴 🟡 🟡 🟡 🟢 🔴
+    - generic [ref=e347]:
+      - heading "전략 선택" [level=2] [ref=e349]
+      - generic [ref=e352]:
+        - button "🏛️ 위원회형 ✓ 여러 에이전트가 투표·합의로 결정. 중요한 아키텍처 결정에 적합." [pressed] [ref=e353] [cursor=pointer]:
+          - generic [ref=e354]: 🏛️
+          - generic [ref=e355]: 위원회형 ✓
+          - generic [ref=e356]: 여러 에이전트가 투표·합의로 결정. 중요한 아키텍처 결정에 적합.
+        - button "👑 리더형 리더 에이전트가 위임·조율. 빠른 실행과 명확한 책임 분리에 적합." [ref=e357] [cursor=pointer]:
+          - generic [ref=e358]: 👑
+          - generic [ref=e359]: 리더형
+          - generic [ref=e360]: 리더 에이전트가 위임·조율. 빠른 실행과 명확한 책임 분리에 적합.
+        - button "🔗 파이프라인형 에이전트가 순서대로 결과물을 넘김. 단계별 변환 작업에 적합." [ref=e361] [cursor=pointer]:
+          - generic [ref=e362]: 🔗
+          - generic [ref=e363]: 파이프라인형
+          - generic [ref=e364]: 에이전트가 순서대로 결과물을 넘김. 단계별 변환 작업에 적합.
+        - button "🔍 동료검토형 에이전트 간 상호 검토. 코드 품질과 정확성이 중요할 때 적합." [ref=e365] [cursor=pointer]:
+          - generic [ref=e366]: 🔍
+          - generic [ref=e367]: 동료검토형
+          - generic [ref=e368]: 에이전트 간 상호 검토. 코드 품질과 정확성이 중요할 때 적합.
+        - button "🎯 전문가형 도메인별 전문 에이전트 배치. 복잡한 멀티도메인 작업에 적합." [ref=e369] [cursor=pointer]:
+          - generic [ref=e370]: 🎯
+          - generic [ref=e371]: 전문가형
+          - generic [ref=e372]: 도메인별 전문 에이전트 배치. 복잡한 멀티도메인 작업에 적합.
+  - tablist "패널 탐색" [ref=e124]:
+    - tab "🤖 에이전트" [ref=e125] [cursor=pointer]:
+      - generic [ref=e126]: 🤖
+      - generic [ref=e127]: 에이전트
+    - tab "📋 작업" [ref=e128] [cursor=pointer]:
+      - generic [ref=e129]: 📋
+      - generic [ref=e130]: 작업
+    - tab "📝 로그" [ref=e131] [cursor=pointer]:
+      - generic [ref=e132]: 📝
+      - generic [ref=e133]: 로그
+    - tab "⚙️ 전략" [active] [selected] [ref=e134] [cursor=pointer]:
+      - generic [ref=e135]: ⚙️
+      - generic [ref=e136]: 전략

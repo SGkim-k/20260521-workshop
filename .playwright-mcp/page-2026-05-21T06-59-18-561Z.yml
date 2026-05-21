@@ -1,0 +1,290 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - heading "Multi-Agent Orchestration Dashboard" [level=1] [ref=e3]
+    - generic "상태 요약" [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: 총 에이전트
+        - generic [ref=e7]: "8"
+      - generic [ref=e8]:
+        - generic [ref=e9]: 실행 중
+        - generic [ref=e10]: "1"
+      - generic [ref=e11]:
+        - generic [ref=e12]: 대기 중
+        - generic [ref=e13]: "3"
+      - generic [ref=e14]:
+        - generic [ref=e15]: 오류
+        - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - generic [ref=e18]: 진행 중 작업
+        - generic [ref=e19]: "2"
+      - generic [ref=e20]:
+        - generic [ref=e21]: 활성 전략
+        - generic [ref=e22]: 위원회형
+  - main [ref=e23]:
+    - generic [ref=e25]:
+      - heading "에이전트" [level=2] [ref=e26]
+      - button "에이전트 패널 접기" [active] [ref=e27] [cursor=pointer]: ▶
+    - generic [ref=e125]:
+      - generic [ref=e126]:
+        - heading "작업 목록" [level=2] [ref=e127]
+        - button "작업 목록 패널 접기" [expanded] [ref=e128] [cursor=pointer]: ▼
+      - generic [ref=e129]:
+        - generic [ref=e130]:
+          - combobox [ref=e131]:
+            - option "모든 상태" [selected]
+            - option "대기"
+            - option "진행 중"
+            - option "완료"
+            - option "블록됨"
+            - option "실패"
+          - combobox [ref=e132]:
+            - option "모든 우선순위" [selected]
+            - option "높음"
+            - option "보통"
+            - option "낮음"
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: "W1-02: HTML 골격 생성"
+              - generic [ref=e137]:
+                - generic [ref=e138]: 완료
+                - generic [ref=e139]: 🔴 높음
+                - generic [ref=e140]: "담당: frontend-dev"
+                - generic [ref=e141]: 09:15
+            - generic [ref=e144]: 100%
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147]: "W1-03: 공통 스타일 시스템"
+              - generic [ref=e148]:
+                - generic [ref=e149]: 완료
+                - generic [ref=e150]: 🔴 높음
+                - generic [ref=e151]: "담당: designer"
+                - generic [ref=e152]: 09:18
+            - generic [ref=e155]: 100%
+          - generic [ref=e156]:
+            - generic [ref=e157]:
+              - generic [ref=e158]: "W1-04: Mock data 정의"
+              - generic [ref=e159]:
+                - generic [ref=e160]: 완료
+                - generic [ref=e161]: 🔴 높음
+                - generic [ref=e162]: "담당: data-designer"
+                - generic [ref=e163]: 09:12
+            - generic [ref=e166]: 100%
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e169]: "W2-02: Agent Cards 패널"
+              - generic [ref=e170]:
+                - generic [ref=e171]: 진행 중
+                - generic [ref=e172]: 🔴 높음
+                - generic [ref=e173]: "담당: frontend-dev"
+                - generic [ref=e174]: 09:35
+            - generic [ref=e177]: 65%
+          - generic [ref=e178]:
+            - generic [ref=e179]:
+              - generic [ref=e180]: "W2-03: Task Status List 패널"
+              - generic [ref=e181]:
+                - generic [ref=e182]: 진행 중
+                - generic [ref=e183]: 🔴 높음
+                - generic [ref=e184]: "담당: frontend-dev"
+                - generic [ref=e185]: 09:30
+            - generic [ref=e188]: 40%
+          - generic [ref=e189]:
+            - generic [ref=e190]:
+              - generic [ref=e191]: "W2-04: Log & Memo 패널"
+              - generic [ref=e192]:
+                - generic [ref=e193]: 대기
+                - generic [ref=e194]: 🟡 보통
+                - generic [ref=e195]: "담당: frontend-dev"
+                - generic [ref=e196]: 09:20
+            - generic [ref=e198]: 0%
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - generic [ref=e201]: "W2-05: Strategy Checklist"
+              - generic [ref=e202]:
+                - generic [ref=e203]: 대기
+                - generic [ref=e204]: 🟡 보통
+                - generic [ref=e205]: "담당: designer"
+                - generic [ref=e206]: 09:20
+            - generic [ref=e208]: 0%
+          - generic [ref=e209]:
+            - generic [ref=e210]:
+              - generic [ref=e211]: "W3-03: 로그 필터 구현"
+              - generic [ref=e212]:
+                - generic [ref=e213]: 블록됨
+                - generic [ref=e214]: 🟡 보통
+                - generic [ref=e215]: "담당: frontend-dev"
+                - generic [ref=e216]: 09:28
+            - generic [ref=e219]: 10%
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - generic [ref=e222]: "W4-04: 최종 점검"
+              - generic [ref=e223]:
+                - generic [ref=e224]: 대기
+                - generic [ref=e225]: 🟢 낮음
+                - generic [ref=e226]: "담당: tester"
+                - generic [ref=e227]: 09:00
+            - generic [ref=e229]: 0%
+          - generic [ref=e230]:
+            - generic [ref=e231]:
+              - generic [ref=e232]: "Code Review: panel.js"
+              - generic [ref=e233]:
+                - generic [ref=e234]: 실패
+                - generic [ref=e235]: 🔴 높음
+                - generic [ref=e236]: "담당: code-reviewer"
+                - generic [ref=e237]: 09:22
+            - generic [ref=e240]: 30%
+    - generic [ref=e241]:
+      - generic [ref=e242]:
+        - heading "로그 & 메모" [level=2] [ref=e243]
+        - button "로그와 메모 패널 접기" [expanded] [ref=e244] [cursor=pointer]: ▼
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - combobox [ref=e247]:
+            - option "모든 에이전트" [selected]
+            - option "leader"
+            - option "data-designer"
+            - option "code-reviewer"
+            - option "frontend-dev"
+            - option "safety-manager"
+            - option "planner"
+            - option "tester"
+            - option "designer"
+          - combobox [ref=e248]:
+            - option "모든 심각도" [selected]
+            - option "Info"
+            - option "경고"
+            - option "오류"
+            - option "성공"
+        - generic [ref=e249]:
+          - generic [ref=e986]:
+            - generic [ref=e987]: 15:59:11
+            - generic [ref=e988]: "[leader]"
+            - generic [ref=e989]: Tool call completed
+          - generic [ref=e990]:
+            - generic [ref=e991]: 15:59:03
+            - generic [ref=e992]: "[designer]"
+            - generic [ref=e993]: Subtask delegated successfully
+          - generic [ref=e994]:
+            - generic [ref=e995]: 15:58:55
+            - generic [ref=e996]: "[code-reviewer]"
+            - generic [ref=e997]: Tool call completed
+          - generic [ref=e998]:
+            - generic [ref=e999]: 15:58:47
+            - generic [ref=e1000]: "[data-designer]"
+            - generic [ref=e1001]: Task checkpoint reached
+          - generic [ref=e1002]:
+            - generic [ref=e1003]: 15:58:39
+            - generic [ref=e1004]: "[safety-manager]"
+            - generic [ref=e1005]: Subtask delegated successfully
+          - generic [ref=e1006]:
+            - generic [ref=e1007]: 15:58:31
+            - generic [ref=e1008]: "[frontend-dev]"
+            - generic [ref=e1009]: Subtask delegated successfully
+          - generic [ref=e1010]:
+            - generic [ref=e1011]: 15:58:23
+            - generic [ref=e1012]: "[frontend-dev]"
+            - generic [ref=e1013]: Task checkpoint reached
+          - generic [ref=e1014]:
+            - generic [ref=e1015]: 15:58:15
+            - generic [ref=e1016]: "[tester]"
+            - generic [ref=e1017]: Verification passed
+          - generic [ref=e1018]:
+            - generic [ref=e1019]: 15:58:07
+            - generic [ref=e1020]: "[tester]"
+            - generic [ref=e1021]: Task checkpoint reached
+          - generic [ref=e1022]:
+            - generic [ref=e1023]: 15:57:59
+            - generic [ref=e1024]: "[designer]"
+            - generic [ref=e1025]: Waiting for dependency resolution
+          - generic [ref=e1026]:
+            - generic [ref=e1027]: 15:57:51
+            - generic [ref=e1028]: "[data-designer]"
+            - generic [ref=e1029]: Waiting for dependency resolution
+          - generic [ref=e1030]:
+            - generic [ref=e1031]: 15:57:43
+            - generic [ref=e1032]: "[frontend-dev]"
+            - generic [ref=e1033]: Waiting for dependency resolution
+          - generic [ref=e1034]:
+            - generic [ref=e1035]: 09:35:12
+            - generic [ref=e1036]: "[leader]"
+            - generic [ref=e1037]: Delegating W2 panel tasks to frontend-dev
+          - generic [ref=e1038]:
+            - generic [ref=e1039]: 09:34:55
+            - generic [ref=e1040]: "[data-designer]"
+            - generic [ref=e1041]: AGENTS mock data schema finalized
+          - generic [ref=e1042]:
+            - generic [ref=e1043]: 09:33:40
+            - generic [ref=e1044]: "[code-reviewer]"
+            - generic [ref=e1045]: "LSP diagnostics: 3 type errors in panel.js"
+          - generic [ref=e1046]:
+            - generic [ref=e1047]: 09:32:10
+            - generic [ref=e1048]: "[frontend-dev]"
+            - generic [ref=e1049]: "Agent Cards panel: 65% complete"
+          - generic [ref=e1050]:
+            - generic [ref=e1051]: 09:31:05
+            - generic [ref=e1052]: "[safety-manager]"
+            - generic [ref=e1053]: Approval gate required before deploy action
+          - generic [ref=e1054]:
+            - generic [ref=e1055]: 09:30:00
+            - generic [ref=e1056]: "[planner]"
+            - generic [ref=e1057]: Dashboard implementation plan saved to .omo/plans/
+          - generic [ref=e1058]:
+            - generic [ref=e1059]: 09:28:45
+            - generic [ref=e1060]: "[tester]"
+            - generic [ref=e1061]: No test tasks assigned yet, standing by
+          - generic [ref=e1062]:
+            - generic [ref=e1063]: 09:27:30
+            - generic [ref=e1064]: "[designer]"
+            - generic [ref=e1065]: Waiting for planner output before UX design
+          - generic [ref=e1066]:
+            - generic [ref=e1067]: 09:26:15
+            - generic [ref=e1068]: "[leader]"
+            - generic [ref=e1069]: Wave 1 foundation complete, starting Wave 2
+          - generic [ref=e1070]:
+            - generic [ref=e1071]: 09:25:00
+            - generic [ref=e1072]: "[data-designer]"
+            - generic [ref=e1073]: Defining TASKS and LOGS data schemas
+          - generic [ref=e1074]:
+            - generic [ref=e1075]: 09:20:00
+            - generic [ref=e1076]: "[frontend-dev]"
+            - generic [ref=e1077]: index.html skeleton created successfully
+          - generic [ref=e1078]:
+            - generic [ref=e1079]: 09:15:00
+            - generic [ref=e1080]: "[leader]"
+            - generic [ref=e1081]: "Session started: dashboard-implementation-plan"
+        - generic [ref=e298]:
+          - heading "📝 메모" [level=3] [ref=e299]
+          - textbox "메모를 입력하세요..." [ref=e300]
+          - generic [ref=e301]:
+            - button "메모 저장" [ref=e302] [cursor=pointer]: 💾 저장
+            - button "입력 초기화" [ref=e303] [cursor=pointer]: ✕ 초기화
+          - generic [ref=e780]:
+            - generic [ref=e781]: "테스트 메모: 대시보드 검증 완료"
+            - generic [ref=e782]:
+              - generic [ref=e783]: 오후 03:58
+              - button "메모 삭제" [ref=e784] [cursor=pointer]: ✕
+    - generic [ref=e306]:
+      - generic [ref=e307]:
+        - heading "전략 선택" [level=2] [ref=e308]
+        - button "전략 선택 패널 접기" [expanded] [ref=e309] [cursor=pointer]: ▼
+      - generic [ref=e873]:
+        - button "🏛️ 위원회형 ✓ 여러 에이전트가 투표·합의로 결정. 중요한 아키텍처 결정에 적합." [pressed] [ref=e874] [cursor=pointer]:
+          - generic [ref=e875]: 🏛️
+          - generic [ref=e876]: 위원회형 ✓
+          - generic [ref=e877]: 여러 에이전트가 투표·합의로 결정. 중요한 아키텍처 결정에 적합.
+        - button "👑 리더형 리더 에이전트가 위임·조율. 빠른 실행과 명확한 책임 분리에 적합." [ref=e878] [cursor=pointer]:
+          - generic [ref=e879]: 👑
+          - generic [ref=e880]: 리더형
+          - generic [ref=e881]: 리더 에이전트가 위임·조율. 빠른 실행과 명확한 책임 분리에 적합.
+        - button "🔗 파이프라인형 에이전트가 순서대로 결과물을 넘김. 단계별 변환 작업에 적합." [ref=e882] [cursor=pointer]:
+          - generic [ref=e883]: 🔗
+          - generic [ref=e884]: 파이프라인형
+          - generic [ref=e885]: 에이전트가 순서대로 결과물을 넘김. 단계별 변환 작업에 적합.
+        - button "🔍 동료검토형 에이전트 간 상호 검토. 코드 품질과 정확성이 중요할 때 적합." [ref=e886] [cursor=pointer]:
+          - generic [ref=e887]: 🔍
+          - generic [ref=e888]: 동료검토형
+          - generic [ref=e889]: 에이전트 간 상호 검토. 코드 품질과 정확성이 중요할 때 적합.
+        - button "🎯 전문가형 도메인별 전문 에이전트 배치. 복잡한 멀티도메인 작업에 적합." [ref=e890] [cursor=pointer]:
+          - generic [ref=e891]: 🎯
+          - generic [ref=e892]: 전문가형
+          - generic [ref=e893]: 도메인별 전문 에이전트 배치. 복잡한 멀티도메인 작업에 적합.

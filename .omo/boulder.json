@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "active_work_id": "dashboard-implementation-plan-a05cb1fa",
+  "works": {
+    "dashboard-implementation-plan-a05cb1fa": {
+      "work_id": "dashboard-implementation-plan-a05cb1fa",
+      "active_plan": "C:\\Users\\82102\\Desktop\\20260521-workshop\\.omo\\plans\\dashboard-implementation-plan.md",
+      "plan_name": "dashboard-implementation-plan",
+      "status": "completed",
+      "started_at": "2026-05-21T06:30:47.152Z",
+      "updated_at": "2026-05-21T07:01:04.274Z",
+      "session_ids": [
+        "ses_1b6c98b33ffe5JYhxJ70JV1mPk"
+      ],
+      "session_origins": {
+        "ses_1b6c98b33ffe5JYhxJ70JV1mPk": "direct"
+      },
+      "agent": "atlas",
+      "task_sessions": {},
+      "ended_at": "2026-05-21T07:01:04.267Z",
+      "elapsed_ms": 1817115
+    }
+  },
+  "active_plan": "C:\\Users\\82102\\Desktop\\20260521-workshop\\.omo\\plans\\dashboard-implementation-plan.md",
+  "started_at": "2026-05-21T06:30:47.152Z",
+  "status": "completed",
+  "updated_at": "2026-05-21T07:01:04.274Z",
+  "session_ids": [
+    "ses_1b6c98b33ffe5JYhxJ70JV1mPk"
+  ],
+  "session_origins": {
+    "ses_1b6c98b33ffe5JYhxJ70JV1mPk": "direct"
+  },
+  "plan_name": "dashboard-implementation-plan",
+  "task_sessions": {},
+  "agent": "atlas",
+  "ended_at": "2026-05-21T07:01:04.267Z",
+  "elapsed_ms": 1817115
+}

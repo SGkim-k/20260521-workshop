@@ -1,0 +1,144 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - heading "Multi-Agent Orchestration Dashboard" [level=1] [ref=e3]
+    - generic "상태 요약" [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: 총 에이전트
+        - generic [ref=e7]: "8"
+      - generic [ref=e8]:
+        - generic [ref=e9]: 실행 중
+        - generic [ref=e10]: "2"
+      - generic [ref=e11]:
+        - generic [ref=e12]: 대기 중
+        - generic [ref=e13]: "2"
+      - generic [ref=e14]:
+        - generic [ref=e15]: 오류
+        - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - generic [ref=e18]: 진행 중 작업
+        - generic [ref=e19]: "2"
+      - generic [ref=e20]:
+        - generic [ref=e21]: 활성 전략
+        - generic [ref=e22]: 위원회형
+  - main [ref=e23]:
+    - generic [ref=e137]:
+      - heading "작업 목록" [level=2] [ref=e139]
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - combobox [ref=e142]:
+            - option "모든 상태" [selected]
+            - option "대기"
+            - option "진행 중"
+            - option "완료"
+            - option "블록됨"
+            - option "실패"
+          - combobox [ref=e143]:
+            - option "모든 우선순위" [selected]
+            - option "높음"
+            - option "보통"
+            - option "낮음"
+        - generic [ref=e144]:
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147]: "W1-02: HTML 골격 생성"
+              - generic [ref=e148]:
+                - generic [ref=e149]: 완료
+                - generic [ref=e150]: 🔴 높음
+                - generic [ref=e151]: "담당: frontend-dev"
+                - generic [ref=e152]: 09:15
+            - generic [ref=e155]: 100%
+          - generic [ref=e156]:
+            - generic [ref=e157]:
+              - generic [ref=e158]: "W1-03: 공통 스타일 시스템"
+              - generic [ref=e159]:
+                - generic [ref=e160]: 완료
+                - generic [ref=e161]: 🔴 높음
+                - generic [ref=e162]: "담당: designer"
+                - generic [ref=e163]: 09:18
+            - generic [ref=e166]: 100%
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e169]: "W1-04: Mock data 정의"
+              - generic [ref=e170]:
+                - generic [ref=e171]: 완료
+                - generic [ref=e172]: 🔴 높음
+                - generic [ref=e173]: "담당: data-designer"
+                - generic [ref=e174]: 09:12
+            - generic [ref=e177]: 100%
+          - generic [ref=e178]:
+            - generic [ref=e179]:
+              - generic [ref=e180]: "W2-02: Agent Cards 패널"
+              - generic [ref=e181]:
+                - generic [ref=e182]: 진행 중
+                - generic [ref=e183]: 🔴 높음
+                - generic [ref=e184]: "담당: frontend-dev"
+                - generic [ref=e185]: 09:35
+            - generic [ref=e188]: 65%
+          - generic [ref=e189]:
+            - generic [ref=e190]:
+              - generic [ref=e191]: "W2-03: Task Status List 패널"
+              - generic [ref=e192]:
+                - generic [ref=e193]: 진행 중
+                - generic [ref=e194]: 🔴 높음
+                - generic [ref=e195]: "담당: frontend-dev"
+                - generic [ref=e196]: 09:30
+            - generic [ref=e199]: 40%
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - generic [ref=e202]: "W2-04: Log & Memo 패널"
+              - generic [ref=e203]:
+                - generic [ref=e204]: 대기
+                - generic [ref=e205]: 🟡 보통
+                - generic [ref=e206]: "담당: frontend-dev"
+                - generic [ref=e207]: 09:20
+            - generic [ref=e209]: 0%
+          - generic [ref=e210]:
+            - generic [ref=e211]:
+              - generic [ref=e212]: "W2-05: Strategy Checklist"
+              - generic [ref=e213]:
+                - generic [ref=e214]: 대기
+                - generic [ref=e215]: 🟡 보통
+                - generic [ref=e216]: "담당: designer"
+                - generic [ref=e217]: 09:20
+            - generic [ref=e219]: 0%
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - generic [ref=e222]: "W3-03: 로그 필터 구현"
+              - generic [ref=e223]:
+                - generic [ref=e224]: 블록됨
+                - generic [ref=e225]: 🟡 보통
+                - generic [ref=e226]: "담당: frontend-dev"
+                - generic [ref=e227]: 09:28
+            - generic [ref=e230]: 10%
+          - generic [ref=e231]:
+            - generic [ref=e232]:
+              - generic [ref=e233]: "W4-04: 최종 점검"
+              - generic [ref=e234]:
+                - generic [ref=e235]: 대기
+                - generic [ref=e236]: 🟢 낮음
+                - generic [ref=e237]: "담당: tester"
+                - generic [ref=e238]: 09:00
+            - generic [ref=e240]: 0%
+          - generic [ref=e241]:
+            - generic [ref=e242]:
+              - generic [ref=e243]: "Code Review: panel.js"
+              - generic [ref=e244]:
+                - generic [ref=e245]: 실패
+                - generic [ref=e246]: 🔴 높음
+                - generic [ref=e247]: "담당: code-reviewer"
+                - generic [ref=e248]: 09:22
+            - generic [ref=e251]: 30%
+    - text: ✓
+  - tablist "패널 탐색" [ref=e124]:
+    - tab "🤖 에이전트" [ref=e125] [cursor=pointer]:
+      - generic [ref=e126]: 🤖
+      - generic [ref=e127]: 에이전트
+    - tab "📋 작업" [active] [selected] [ref=e128] [cursor=pointer]:
+      - generic [ref=e129]: 📋
+      - generic [ref=e130]: 작업
+    - tab "📝 로그" [ref=e131] [cursor=pointer]:
+      - generic [ref=e132]: 📝
+      - generic [ref=e133]: 로그
+    - tab "⚙️ 전략" [ref=e134] [cursor=pointer]:
+      - generic [ref=e135]: ⚙️
+      - generic [ref=e136]: 전략

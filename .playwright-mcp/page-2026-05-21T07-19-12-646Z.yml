@@ -1,0 +1,128 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - heading "Multi-Agent Orchestration Dashboard" [level=1] [ref=e3]
+    - generic "상태 요약" [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: 총 에이전트
+        - generic [ref=e7]: "8"
+      - generic [ref=e8]:
+        - generic [ref=e9]: 실행 중
+        - generic [ref=e10]: "2"
+      - generic [ref=e11]:
+        - generic [ref=e12]: 대기 중
+        - generic [ref=e13]: "2"
+      - generic [ref=e14]:
+        - generic [ref=e15]: 오류
+        - generic [ref=e16]: "1"
+      - generic [ref=e17]:
+        - generic [ref=e18]: 진행 중 작업
+        - generic [ref=e19]: "2"
+      - generic [ref=e20]:
+        - generic [ref=e21]: 활성 전략
+        - generic [ref=e22]: 위원회형
+  - main [ref=e23]:
+    - generic [ref=e24]:
+      - heading "에이전트" [level=2] [ref=e26]
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - generic [ref=e31]: Leader Agent
+            - generic [ref=e32]: 실행 중
+            - generic [ref=e33]: claude-sonnet-4-6
+          - generic [ref=e34]: 전체 방향 조율
+          - generic [ref=e35]: ↳ Delegating W2 tasks to sub-agents · 방금 전
+          - generic [ref=e36]:
+            - button "일시정지 Leader Agent" [ref=e37] [cursor=pointer]: ⏸ 일시정지
+            - button "재개 Leader Agent" [ref=e38] [cursor=pointer]: ▶ 재개
+            - button "Leader Agent 로그 보기" [ref=e39] [cursor=pointer]: 📋 로그
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e43]: Planner
+            - generic [ref=e44]: 유휴
+            - generic [ref=e45]: gpt-4o-mini
+          - generic [ref=e46]: 요구사항 정의
+          - generic [ref=e47]: ↳ Dashboard plan finalized · 5분 전
+          - generic [ref=e48]:
+            - button "일시정지 Planner" [ref=e49] [cursor=pointer]: ⏸ 일시정지
+            - button "재개 Planner" [ref=e50] [cursor=pointer]: ▶ 재개
+            - button "Planner 로그 보기" [ref=e51] [cursor=pointer]: 📋 로그
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e55]: Designer
+            - generic [ref=e56]: 대기 중
+            - generic [ref=e57]: claude-haiku
+          - generic [ref=e58]: UX 설계
+          - generic [ref=e59]: ↳ Waiting for planner output · 3분 전
+          - generic [ref=e60]:
+            - button "일시정지 Designer" [ref=e61] [cursor=pointer]: ⏸ 일시정지
+            - button "재개 Designer" [ref=e62] [cursor=pointer]: ▶ 재개
+            - button "Designer 로그 보기" [ref=e63] [cursor=pointer]: 📋 로그
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e67]: Data Designer
+            - generic [ref=e68]: 실행 중
+            - generic [ref=e69]: claude-sonnet-4-6
+          - generic [ref=e70]: 데이터 모델링
+          - generic [ref=e71]: ↳ Defining AGENTS schema · 1분 전
+          - generic [ref=e72]:
+            - button "일시정지 Data Designer" [ref=e73] [cursor=pointer]: ⏸ 일시정지
+            - button "재개 Data Designer" [ref=e74] [cursor=pointer]: ▶ 재개
+            - button "Data Designer 로그 보기" [ref=e75] [cursor=pointer]: 📋 로그
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e79]: Frontend Dev
+            - generic [ref=e80]: 유휴
+            - generic [ref=e81]: claude-haiku
+          - generic [ref=e82]: 화면 구현
+          - generic [ref=e83]: ↳ Awaiting design specs · 10분 전
+          - generic [ref=e84]:
+            - button "일시정지 Frontend Dev" [ref=e85] [cursor=pointer]: ⏸ 일시정지
+            - button "재개 Frontend Dev" [ref=e86] [cursor=pointer]: ▶ 재개
+            - button "Frontend Dev 로그 보기" [ref=e87] [cursor=pointer]: 📋 로그
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - generic [ref=e91]: Tester
+            - generic [ref=e92]: 유휴
+            - generic [ref=e93]: gpt-4o-mini
+          - generic [ref=e94]: 검증 담당
+          - generic [ref=e95]: ↳ No tasks assigned yet · 15분 전
+          - generic [ref=e96]:
+            - button "일시정지 Tester" [ref=e97] [cursor=pointer]: ⏸ 일시정지
+            - button "재개 Tester" [ref=e98] [cursor=pointer]: ▶ 재개
+            - button "Tester 로그 보기" [ref=e99] [cursor=pointer]: 📋 로그
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - generic [ref=e103]: Code Reviewer
+            - generic [ref=e104]: 오류
+            - generic [ref=e105]: claude-sonnet-4-6
+          - generic [ref=e106]: 코드 리뷰
+          - generic [ref=e107]: ↳ LSP diagnostics failed on panel.js · 2분 전
+          - generic [ref=e108]:
+            - button "일시정지 Code Reviewer" [ref=e109] [cursor=pointer]: ⏸ 일시정지
+            - button "재개 Code Reviewer" [ref=e110] [cursor=pointer]: ▶ 재개
+            - button "Code Reviewer 로그 보기" [ref=e111] [cursor=pointer]: 📋 로그
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e115]: Safety Manager
+            - generic [ref=e116]: 대기 중
+            - generic [ref=e117]: claude-haiku
+          - generic [ref=e118]: 안전 점검
+          - generic [ref=e119]: ↳ Reviewing approval gates · 7분 전
+          - generic [ref=e120]:
+            - button "일시정지 Safety Manager" [ref=e121] [cursor=pointer]: ⏸ 일시정지
+            - button "재개 Safety Manager" [ref=e122] [cursor=pointer]: ▶ 재개
+            - button "Safety Manager 로그 보기" [ref=e123] [cursor=pointer]: 📋 로그
+    - text: 🔴 🔴 🔴 🔴 🔴 🟡 🟡 🟡 🟢 🔴 ✓
+  - tablist "패널 탐색" [ref=e124]:
+    - tab "🤖 에이전트" [selected] [ref=e125] [cursor=pointer]:
+      - generic [ref=e126]: 🤖
+      - generic [ref=e127]: 에이전트
+    - tab "📋 작업" [ref=e128] [cursor=pointer]:
+      - generic [ref=e129]: 📋
+      - generic [ref=e130]: 작업
+    - tab "📝 로그" [ref=e131] [cursor=pointer]:
+      - generic [ref=e132]: 📝
+      - generic [ref=e133]: 로그
+    - tab "⚙️ 전략" [ref=e134] [cursor=pointer]:
+      - generic [ref=e135]: ⚙️
+      - generic [ref=e136]: 전략
